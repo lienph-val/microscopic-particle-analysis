@@ -1,0 +1,29 @@
+{
+  "family": "unet",
+  "method": "UNet",
+  "variant": "rgb_flat_s150",
+  "in_ch": 3,
+  "checkpoint": "results/30_unet/checkpoints/unet_rgb_flat_s150.pt",
+  "params": {
+    "thresh": 0.8,
+    "low_ratio": 0.5,
+    "min_obj": 30
+  },
+  "watershed": {
+    "mode": "dt",
+    "h_val": 13,
+    "close_r": 2,
+    "min_area_px": 150
+  },
+  "train": {
+    "epochs": 30,
+    "batch_size": 8,
+    "lr": 0.001,
+    "base_ch": 32,
+    "seed": 42
+  },
+  "val_edge_f1": 0.703158504608225,
+  "val_grain_f1": 0.735931487558667,
+  "tune_edge_f1": 0.703158504608225,
+  "tune_grain_f1": 0.735931487558667
+}

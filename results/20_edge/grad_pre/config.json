@@ -1,0 +1,16 @@
+{
+  "method": "GRAD_PRE",
+  "family": "edge",
+  "variant": "precomputed",
+  "params": {
+    "thresh": 0.05
+  },
+  "tune_edge_f1": 0.3379171302403666,
+  "watershed": {
+    "mode": "dt",
+    "h_val": 9,
+    "close_r": 2,
+    "min_area_px": 150
+  },
+  "tune_grain_f1": 0.26718734066608474
+}

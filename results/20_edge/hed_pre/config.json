@@ -1,0 +1,16 @@
+{
+  "method": "HED_PRE",
+  "family": "edge",
+  "variant": "precomputed",
+  "params": {
+    "thresh": 0.1
+  },
+  "tune_edge_f1": 0.36709784727174344,
+  "watershed": {
+    "mode": "dt",
+    "h_val": 13,
+    "close_r": 1,
+    "min_area_px": 150
+  },
+  "tune_grain_f1": 0.40363546250605997
+}

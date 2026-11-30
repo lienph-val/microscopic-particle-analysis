@@ -1,0 +1,6 @@
+variant,in_ch,n_params,best_epoch,best_val_dice,best_thresh,val_edge_f1,val_edge_f1_std,train_time_s,ckpt_path
+rgb_flat_s150,3,7240801,17,0.6983379800156283,0.7,0.7019142522885545,0.034325179678383104,393.031534910202,/content/drive/MyDrive/Colab Notebooks/results/30_unet/checkpoints/unet_rgb_flat_s150.pt
+flat_s150,1,7240225,17,0.6973263596877453,0.7,0.6996117657604125,0.03223298154078614,390.1506884098053,/content/drive/MyDrive/Colab Notebooks/results/30_unet/checkpoints/unet_flat_s150.pt
+gray,1,7240225,17,0.6975401308035749,0.7,0.6969995958086236,0.03293172007632865,266.3643846511841,/content/drive/MyDrive/Colab Notebooks/results/30_unet/checkpoints/unet_gray.pt
+rgb_clahe,3,7240801,15,0.6993358219321076,0.7,0.6928990573783406,0.03492130146130229,258.5103921890259,/content/drive/MyDrive/Colab Notebooks/results/30_unet/checkpoints/unet_rgb_clahe.pt
+rgb,3,7240801,15,0.6992657414057991,0.7,0.6923389944018398,0.03236431599128735,257.6079559326172,/content/drive/MyDrive/Colab Notebooks/results/30_unet/checkpoints/unet_rgb.pt

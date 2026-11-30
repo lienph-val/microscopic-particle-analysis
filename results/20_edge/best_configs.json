@@ -1,0 +1,89 @@
+{
+  "tune_ids": [
+    1,
+    13,
+    27,
+    39
+  ],
+  "val_ids": [
+    6,
+    17,
+    21,
+    22,
+    26,
+    29
+  ],
+  "test_ids": [
+    5,
+    8,
+    19,
+    33,
+    38,
+    40
+  ],
+  "best_configs": {
+    "GRAD_PRE": {
+      "variant": "precomputed",
+      "params": {
+        "thresh": 0.05
+      },
+      "tune_edge_f1": 0.3379171302403666,
+      "watershed": {
+        "mode": "dt",
+        "h_val": 9,
+        "close_r": 2,
+        "min_area_px": 150
+      },
+      "tune_grain_f1": 0.26718734066608474
+    },
+    "HED_PRE": {
+      "variant": "precomputed",
+      "params": {
+        "thresh": 0.1
+      },
+      "tune_edge_f1": 0.36709784727174344,
+      "watershed": {
+        "mode": "dt",
+        "h_val": 13,
+        "close_r": 1,
+        "min_area_px": 150
+      },
+      "tune_grain_f1": 0.40363546250605997
+    },
+    "Canny": {
+      "variant": "gray",
+      "params": {
+        "sigma": 0.5,
+        "low": 0.8,
+        "high": 0.92
+      },
+      "tune_edge_f1": 0.2832547625833581,
+      "watershed": {
+        "mode": "dt",
+        "h_val": 9,
+        "close_r": 1,
+        "min_area_px": 150
+      },
+      "tune_grain_f1": 0.3193270845316375
+    },
+    "Sato": {
+      "variant": "gray",
+      "params": {
+        "sigmas": [
+          4,
+          6,
+          10
+        ],
+        "thresh": 0.8
+      },
+      "tune_edge_f1": 0.6129585003391831,
+      "watershed": {
+        "mode": "dt",
+        "h_val": 13,
+        "close_r": 1,
+        "min_area_px": 150
+      },
+      "tune_grain_f1": 0.5876202415240744
+    }
+  }
+}

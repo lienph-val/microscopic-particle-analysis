@@ -1,0 +1,187 @@
+method,variant,params,mean_edge_f1
+Canny,gray,"{'sigma': 1.0, 'low': 0.05, 'high': 0.15}",0.30406265908157426
+Canny,gray,"{'sigma': 1.0, 'low': 0.08, 'high': 0.2}",0.3147096460766128
+Canny,gray,"{'sigma': 1.0, 'low': 0.1, 'high': 0.25}",0.3184730998680867
+Canny,gray,"{'sigma': 1.0, 'low': 0.15, 'high': 0.35}",0.3150885113500374
+Canny,gray,"{'sigma': 1.5, 'low': 0.05, 'high': 0.15}",0.3021687612884402
+Canny,gray,"{'sigma': 1.5, 'low': 0.08, 'high': 0.2}",0.30303845629514214
+Canny,gray,"{'sigma': 1.5, 'low': 0.1, 'high': 0.25}",0.29902130656511955
+Canny,gray,"{'sigma': 1.5, 'low': 0.15, 'high': 0.35}",0.2869677080275088
+Canny,gray,"{'sigma': 2.0, 'low': 0.05, 'high': 0.15}",0.2868074338101161
+Canny,gray,"{'sigma': 2.0, 'low': 0.08, 'high': 0.2}",0.2808677948425442
+Canny,gray,"{'sigma': 2.0, 'low': 0.1, 'high': 0.25}",0.27348556787899975
+Canny,gray,"{'sigma': 2.0, 'low': 0.15, 'high': 0.35}",0.263521580889975
+Canny,gray,"{'sigma': 2.5, 'low': 0.05, 'high': 0.15}",0.2670660187439948
+Canny,gray,"{'sigma': 2.5, 'low': 0.08, 'high': 0.2}",0.26092740141311765
+Canny,gray,"{'sigma': 2.5, 'low': 0.1, 'high': 0.25}",0.2552031097982037
+Canny,gray,"{'sigma': 2.5, 'low': 0.15, 'high': 0.35}",0.2533453735250221
+Canny,gray,"{'sigma': 3.0, 'low': 0.05, 'high': 0.15}",0.2510549424653803
+Canny,gray,"{'sigma': 3.0, 'low': 0.08, 'high': 0.2}",0.24515798043499087
+Canny,gray,"{'sigma': 3.0, 'low': 0.1, 'high': 0.25}",0.24348865438942424
+Canny,gray,"{'sigma': 3.0, 'low': 0.15, 'high': 0.35}",0.24317608560861068
+Canny,flat,"{'sigma': 1.0, 'low': 0.05, 'high': 0.15}",0.31769927933077846
+Canny,flat,"{'sigma': 1.0, 'low': 0.08, 'high': 0.2}",0.32182175350200815
+Canny,flat,"{'sigma': 1.0, 'low': 0.1, 'high': 0.25}",0.31910770310350595
+Canny,flat,"{'sigma': 1.0, 'low': 0.15, 'high': 0.35}",0.3056653393003932
+Canny,flat,"{'sigma': 1.5, 'low': 0.05, 'high': 0.15}",0.3050532693363391
+Canny,flat,"{'sigma': 1.5, 'low': 0.08, 'high': 0.2}",0.2992476807121673
+Canny,flat,"{'sigma': 1.5, 'low': 0.1, 'high': 0.25}",0.2902815844370579
+Canny,flat,"{'sigma': 1.5, 'low': 0.15, 'high': 0.35}",0.27513289853084105
+Canny,flat,"{'sigma': 2.0, 'low': 0.05, 'high': 0.15}",0.28227444205653907
+Canny,flat,"{'sigma': 2.0, 'low': 0.08, 'high': 0.2}",0.27320570954616696
+Canny,flat,"{'sigma': 2.0, 'low': 0.1, 'high': 0.25}",0.26450345786643337
+Canny,flat,"{'sigma': 2.0, 'low': 0.15, 'high': 0.35}",0.26018770320762263
+Canny,flat,"{'sigma': 2.5, 'low': 0.05, 'high': 0.15}",0.26245869584266873
+Canny,flat,"{'sigma': 2.5, 'low': 0.08, 'high': 0.2}",0.2545337728996309
+Canny,flat,"{'sigma': 2.5, 'low': 0.1, 'high': 0.25}",0.2528531902279857
+Canny,flat,"{'sigma': 2.5, 'low': 0.15, 'high': 0.35}",0.24978947131681398
+Canny,flat,"{'sigma': 3.0, 'low': 0.05, 'high': 0.15}",0.24609037191648675
+Canny,flat,"{'sigma': 3.0, 'low': 0.08, 'high': 0.2}",0.24416119495948396
+Canny,flat,"{'sigma': 3.0, 'low': 0.1, 'high': 0.25}",0.2427333589876785
+Canny,flat,"{'sigma': 3.0, 'low': 0.15, 'high': 0.35}",0.2301084411746922
+Canny,flat+denoise,"{'sigma': 1.0, 'low': 0.05, 'high': 0.15}",0.3114434386638903
+Canny,flat+denoise,"{'sigma': 1.0, 'low': 0.08, 'high': 0.2}",0.3055020665388517
+Canny,flat+denoise,"{'sigma': 1.0, 'low': 0.1, 'high': 0.25}",0.2981673940682515
+Canny,flat+denoise,"{'sigma': 1.0, 'low': 0.15, 'high': 0.35}",0.284960057104746
+Canny,flat+denoise,"{'sigma': 1.5, 'low': 0.05, 'high': 0.15}",0.29480442142484126
+Canny,flat+denoise,"{'sigma': 1.5, 'low': 0.08, 'high': 0.2}",0.28518166123038263
+Canny,flat+denoise,"{'sigma': 1.5, 'low': 0.1, 'high': 0.25}",0.27752304940270783
+Canny,flat+denoise,"{'sigma': 1.5, 'low': 0.15, 'high': 0.35}",0.26651571431473586
+Canny,flat+denoise,"{'sigma': 2.0, 'low': 0.05, 'high': 0.15}",0.2757395386184702
+Canny,flat+denoise,"{'sigma': 2.0, 'low': 0.08, 'high': 0.2}",0.26595680834883173
+Canny,flat+denoise,"{'sigma': 2.0, 'low': 0.1, 'high': 0.25}",0.2605413537328438
+Canny,flat+denoise,"{'sigma': 2.0, 'low': 0.15, 'high': 0.35}",0.2584240568556004
+Canny,flat+denoise,"{'sigma': 2.5, 'low': 0.05, 'high': 0.15}",0.2576644869053761
+Canny,flat+denoise,"{'sigma': 2.5, 'low': 0.08, 'high': 0.2}",0.25259283599954124
+Canny,flat+denoise,"{'sigma': 2.5, 'low': 0.1, 'high': 0.25}",0.25179580848397903
+Canny,flat+denoise,"{'sigma': 2.5, 'low': 0.15, 'high': 0.35}",0.24745885456050432
+Canny,flat+denoise,"{'sigma': 3.0, 'low': 0.05, 'high': 0.15}",0.244772170068783
+Canny,flat+denoise,"{'sigma': 3.0, 'low': 0.08, 'high': 0.2}",0.24221738229934406
+Canny,flat+denoise,"{'sigma': 3.0, 'low': 0.1, 'high': 0.25}",0.23979070835253452
+Canny,flat+denoise,"{'sigma': 3.0, 'low': 0.15, 'high': 0.35}",0.22752102412804878
+Canny,flat+clahe,"{'sigma': 1.0, 'low': 0.05, 'high': 0.15}",0.2903186012801865
+Canny,flat+clahe,"{'sigma': 1.0, 'low': 0.08, 'high': 0.2}",0.30251183697100154
+Canny,flat+clahe,"{'sigma': 1.0, 'low': 0.1, 'high': 0.25}",0.3095347221568713
+Canny,flat+clahe,"{'sigma': 1.0, 'low': 0.15, 'high': 0.35}",0.3138427563820271
+Canny,flat+clahe,"{'sigma': 1.5, 'low': 0.05, 'high': 0.15}",0.29439165987282334
+Canny,flat+clahe,"{'sigma': 1.5, 'low': 0.08, 'high': 0.2}",0.29841535307298495
+Canny,flat+clahe,"{'sigma': 1.5, 'low': 0.1, 'high': 0.25}",0.2965598944218537
+Canny,flat+clahe,"{'sigma': 1.5, 'low': 0.15, 'high': 0.35}",0.2840326916704259
+Canny,flat+clahe,"{'sigma': 2.0, 'low': 0.05, 'high': 0.15}",0.2805769005058444
+Canny,flat+clahe,"{'sigma': 2.0, 'low': 0.08, 'high': 0.2}",0.27662868071038005
+Canny,flat+clahe,"{'sigma': 2.0, 'low': 0.1, 'high': 0.25}",0.2689051119554817
+Canny,flat+clahe,"{'sigma': 2.0, 'low': 0.15, 'high': 0.35}",0.25304268548758835
+Canny,flat+clahe,"{'sigma': 2.5, 'low': 0.05, 'high': 0.15}",0.26232305258723854
+Canny,flat+clahe,"{'sigma': 2.5, 'low': 0.08, 'high': 0.2}",0.25284358527780704
+Canny,flat+clahe,"{'sigma': 2.5, 'low': 0.1, 'high': 0.25}",0.24482676145720023
+Canny,flat+clahe,"{'sigma': 2.5, 'low': 0.15, 'high': 0.35}",0.23817495160262858
+Canny,flat+clahe,"{'sigma': 3.0, 'low': 0.05, 'high': 0.15}",0.24197987895376105
+Canny,flat+clahe,"{'sigma': 3.0, 'low': 0.08, 'high': 0.2}",0.23501630561646772
+Canny,flat+clahe,"{'sigma': 3.0, 'low': 0.1, 'high': 0.25}",0.22991433289383167
+Canny,flat+clahe,"{'sigma': 3.0, 'low': 0.15, 'high': 0.35}",0.2273836473152663
+Canny,full,"{'sigma': 1.0, 'low': 0.05, 'high': 0.15}",0.3042601198432668
+Canny,full,"{'sigma': 1.0, 'low': 0.08, 'high': 0.2}",0.3094695036406464
+Canny,full,"{'sigma': 1.0, 'low': 0.1, 'high': 0.25}",0.309694111784824
+Canny,full,"{'sigma': 1.0, 'low': 0.15, 'high': 0.35}",0.3020519399834643
+Canny,full,"{'sigma': 1.5, 'low': 0.05, 'high': 0.15}",0.2965595616892412
+Canny,full,"{'sigma': 1.5, 'low': 0.08, 'high': 0.2}",0.2961522182767374
+Canny,full,"{'sigma': 1.5, 'low': 0.1, 'high': 0.25}",0.2922025797973373
+Canny,full,"{'sigma': 1.5, 'low': 0.15, 'high': 0.35}",0.27742073374271053
+Canny,full,"{'sigma': 2.0, 'low': 0.05, 'high': 0.15}",0.2816562066581161
+Canny,full,"{'sigma': 2.0, 'low': 0.08, 'high': 0.2}",0.2756405301328467
+Canny,full,"{'sigma': 2.0, 'low': 0.1, 'high': 0.25}",0.26816282307060446
+Canny,full,"{'sigma': 2.0, 'low': 0.15, 'high': 0.35}",0.25555942219874245
+Canny,full,"{'sigma': 2.5, 'low': 0.05, 'high': 0.15}",0.262068574006765
+Canny,full,"{'sigma': 2.5, 'low': 0.08, 'high': 0.2}",0.2561717248216476
+Canny,full,"{'sigma': 2.5, 'low': 0.1, 'high': 0.25}",0.24790985810009364
+Canny,full,"{'sigma': 2.5, 'low': 0.15, 'high': 0.35}",0.2423781386172979
+Canny,full,"{'sigma': 3.0, 'low': 0.05, 'high': 0.15}",0.2453198087191289
+Canny,full,"{'sigma': 3.0, 'low': 0.08, 'high': 0.2}",0.23772552826352833
+Canny,full,"{'sigma': 3.0, 'low': 0.1, 'high': 0.25}",0.23371462877904836
+Canny,full,"{'sigma': 3.0, 'low': 0.15, 'high': 0.35}",0.23217294437782798
+Sato,gray,"{'sigmas': [1, 2, 3], 'thresh': 0.05}",0.3375016832847985
+Sato,gray,"{'sigmas': [1, 2, 3], 'thresh': 0.1}",0.3796843162844239
+Sato,gray,"{'sigmas': [1, 2, 3], 'thresh': 0.15}",0.38708966456185545
+Sato,gray,"{'sigmas': [1, 2, 3], 'thresh': 0.2}",0.3855527443089695
+Sato,gray,"{'sigmas': [1, 2, 3], 'thresh': 0.25}",0.3830351521498834
+Sato,gray,"{'sigmas': [1, 2, 3], 'thresh': 0.3}",0.3781176186336311
+Sato,gray,"{'sigmas': [1, 2, 3], 'thresh': 0.4}",0.34811258465838346
+Sato,gray,"{'sigmas': [1, 3, 5], 'thresh': 0.05}",0.3226998389699386
+Sato,gray,"{'sigmas': [1, 3, 5], 'thresh': 0.1}",0.37794169185464643
+Sato,gray,"{'sigmas': [1, 3, 5], 'thresh': 0.15}",0.40327235366212916
+Sato,gray,"{'sigmas': [1, 3, 5], 'thresh': 0.2}",0.4156566580062607
+Sato,gray,"{'sigmas': [1, 3, 5], 'thresh': 0.25}",0.42529581410101125
+Sato,gray,"{'sigmas': [1, 3, 5], 'thresh': 0.3}",0.43254870012150726
+Sato,gray,"{'sigmas': [1, 3, 5], 'thresh': 0.4}",0.43182397430762187
+Sato,flat,"{'sigmas': [1, 2, 3], 'thresh': 0.05}",0.34323054076731696
+Sato,flat,"{'sigmas': [1, 2, 3], 'thresh': 0.1}",0.3824715999676901
+Sato,flat,"{'sigmas': [1, 2, 3], 'thresh': 0.15}",0.38716537069300516
+Sato,flat,"{'sigmas': [1, 2, 3], 'thresh': 0.2}",0.38338270280506787
+Sato,flat,"{'sigmas': [1, 2, 3], 'thresh': 0.25}",0.3779823485833296
+Sato,flat,"{'sigmas': [1, 2, 3], 'thresh': 0.3}",0.3687406661293848
+Sato,flat,"{'sigmas': [1, 2, 3], 'thresh': 0.4}",0.32669932178434186
+Sato,flat,"{'sigmas': [1, 3, 5], 'thresh': 0.05}",0.33007450231601865
+Sato,flat,"{'sigmas': [1, 3, 5], 'thresh': 0.1}",0.3840171874404236
+Sato,flat,"{'sigmas': [1, 3, 5], 'thresh': 0.15}",0.40873467219312487
+Sato,flat,"{'sigmas': [1, 3, 5], 'thresh': 0.2}",0.41796385919857615
+Sato,flat,"{'sigmas': [1, 3, 5], 'thresh': 0.25}",0.4244261352999116
+Sato,flat,"{'sigmas': [1, 3, 5], 'thresh': 0.3}",0.4292665495774608
+Sato,flat,"{'sigmas': [1, 3, 5], 'thresh': 0.4}",0.4141513498533651
+Sato,flat+denoise,"{'sigmas': [1, 2, 3], 'thresh': 0.05}",0.36576815690230025
+Sato,flat+denoise,"{'sigmas': [1, 2, 3], 'thresh': 0.1}",0.38888585362543826
+Sato,flat+denoise,"{'sigmas': [1, 2, 3], 'thresh': 0.15}",0.39111637168225055
+Sato,flat+denoise,"{'sigmas': [1, 2, 3], 'thresh': 0.2}",0.3900919247867167
+Sato,flat+denoise,"{'sigmas': [1, 2, 3], 'thresh': 0.25}",0.3862478714520409
+Sato,flat+denoise,"{'sigmas': [1, 2, 3], 'thresh': 0.3}",0.37572390549610213
+Sato,flat+denoise,"{'sigmas': [1, 2, 3], 'thresh': 0.4}",0.32180211600691555
+Sato,flat+denoise,"{'sigmas': [1, 3, 5], 'thresh': 0.05}",0.36758761223389724
+Sato,flat+denoise,"{'sigmas': [1, 3, 5], 'thresh': 0.1}",0.41160076817009467
+Sato,flat+denoise,"{'sigmas': [1, 3, 5], 'thresh': 0.15}",0.43337777537091493
+Sato,flat+denoise,"{'sigmas': [1, 3, 5], 'thresh': 0.2}",0.44138959989809845
+Sato,flat+denoise,"{'sigmas': [1, 3, 5], 'thresh': 0.25}",0.44955112220880555
+Sato,flat+denoise,"{'sigmas': [1, 3, 5], 'thresh': 0.3}",0.45135056512295
+Sato,flat+denoise,"{'sigmas': [1, 3, 5], 'thresh': 0.4}",0.428144842937991
+Sato,flat+clahe,"{'sigmas': [1, 2, 3], 'thresh': 0.05}",0.3099449902393776
+Sato,flat+clahe,"{'sigmas': [1, 2, 3], 'thresh': 0.1}",0.36211318766268696
+Sato,flat+clahe,"{'sigmas': [1, 2, 3], 'thresh': 0.15}",0.3743532792618081
+Sato,flat+clahe,"{'sigmas': [1, 2, 3], 'thresh': 0.2}",0.3724262405445974
+Sato,flat+clahe,"{'sigmas': [1, 2, 3], 'thresh': 0.25}",0.3684307722204326
+Sato,flat+clahe,"{'sigmas': [1, 2, 3], 'thresh': 0.3}",0.3614871602425156
+Sato,flat+clahe,"{'sigmas': [1, 2, 3], 'thresh': 0.4}",0.329946103642996
+Sato,flat+clahe,"{'sigmas': [1, 3, 5], 'thresh': 0.05}",0.2957101026227907
+Sato,flat+clahe,"{'sigmas': [1, 3, 5], 'thresh': 0.1}",0.35523301817562913
+Sato,flat+clahe,"{'sigmas': [1, 3, 5], 'thresh': 0.15}",0.3854904326516071
+Sato,flat+clahe,"{'sigmas': [1, 3, 5], 'thresh': 0.2}",0.40020031885258495
+Sato,flat+clahe,"{'sigmas': [1, 3, 5], 'thresh': 0.25}",0.40856288223446474
+Sato,flat+clahe,"{'sigmas': [1, 3, 5], 'thresh': 0.3}",0.41663845056015036
+Sato,flat+clahe,"{'sigmas': [1, 3, 5], 'thresh': 0.4}",0.415341898339534
+Sato,full,"{'sigmas': [1, 2, 3], 'thresh': 0.05}",0.35143727369594335
+Sato,full,"{'sigmas': [1, 2, 3], 'thresh': 0.1}",0.3793175399684954
+Sato,full,"{'sigmas': [1, 2, 3], 'thresh': 0.15}",0.38536002834226846
+Sato,full,"{'sigmas': [1, 2, 3], 'thresh': 0.2}",0.38507486201878105
+Sato,full,"{'sigmas': [1, 2, 3], 'thresh': 0.25}",0.3814750914123629
+Sato,full,"{'sigmas': [1, 2, 3], 'thresh': 0.3}",0.3734999571394369
+Sato,full,"{'sigmas': [1, 2, 3], 'thresh': 0.4}",0.3324222965163297
+Sato,full,"{'sigmas': [1, 3, 5], 'thresh': 0.05}",0.3502624784068809
+Sato,full,"{'sigmas': [1, 3, 5], 'thresh': 0.1}",0.39500870267821553
+Sato,full,"{'sigmas': [1, 3, 5], 'thresh': 0.15}",0.41913455824766976
+Sato,full,"{'sigmas': [1, 3, 5], 'thresh': 0.2}",0.4333485028441184
+Sato,full,"{'sigmas': [1, 3, 5], 'thresh': 0.25}",0.4406882483810532
+Sato,full,"{'sigmas': [1, 3, 5], 'thresh': 0.3}",0.4463894706964768
+Sato,full,"{'sigmas': [1, 3, 5], 'thresh': 0.4}",0.4358317706281793
+GRAD_PRE,precomputed,{'thresh': 0.2},0.3219259117337954
+GRAD_PRE,precomputed,{'thresh': 0.3},0.3219259117337954
+GRAD_PRE,precomputed,{'thresh': 0.4},0.3219259117337954
+GRAD_PRE,precomputed,{'thresh': 0.5},0.3219259117337954
+GRAD_PRE,precomputed,{'thresh': 0.6},0.3219259117337954
+GRAD_PRE,precomputed,{'thresh': 0.7},0.3219259117337954
+GRAD_PRE,precomputed,{'thresh': 0.8},0.3219259117337954
+GRAD_PRE,precomputed,{'thresh': 0.85},0.3218480603887534
+HED_PRE,precomputed,{'thresh': 0.2},0.31258642003747217
+HED_PRE,precomputed,{'thresh': 0.3},0.31258642003747217
+HED_PRE,precomputed,{'thresh': 0.4},0.31258642003747217
+HED_PRE,precomputed,{'thresh': 0.5},0.31258642003747217
+HED_PRE,precomputed,{'thresh': 0.6},0.31258642003747217
+HED_PRE,precomputed,{'thresh': 0.7},0.31258642003747217
+HED_PRE,precomputed,{'thresh': 0.8},0.31258642003747217
+HED_PRE,precomputed,{'thresh': 0.85},0.3124215960591141
