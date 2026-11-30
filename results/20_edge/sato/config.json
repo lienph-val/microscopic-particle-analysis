@@ -1,0 +1,21 @@
+{
+  "method": "Sato",
+  "family": "edge",
+  "variant": "gray",
+  "params": {
+    "sigmas": [
+      4,
+      6,
+      10
+    ],
+    "thresh": 0.8
+  },
+  "tune_edge_f1": 0.6129585003391831,
+  "watershed": {
+    "mode": "dt",
+    "h_val": 13,
+    "close_r": 1,
+    "min_area_px": 150
+  },
+  "tune_grain_f1": 0.5876202415240744
+}

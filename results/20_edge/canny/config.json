@@ -1,0 +1,18 @@
+{
+  "method": "Canny",
+  "family": "edge",
+  "variant": "gray",
+  "params": {
+    "sigma": 0.5,
+    "low": 0.8,
+    "high": 0.92
+  },
+  "tune_edge_f1": 0.2832547625833581,
+  "watershed": {
+    "mode": "dt",
+    "h_val": 9,
+    "close_r": 1,
+    "min_area_px": 150
+  },
+  "tune_grain_f1": 0.3193270845316375
+}
