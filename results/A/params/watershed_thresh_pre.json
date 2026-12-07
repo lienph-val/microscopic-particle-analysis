@@ -1,0 +1,20 @@
+{
+  "method": "thresh_pre",
+  "h": 12,
+  "band_r": 5,
+  "min_grain_px": 150,
+  "iou_thr": 0.5,
+  "train_grain_f1": 0.6442,
+  "tuned_on_groups": [
+    1,
+    4,
+    10,
+    13,
+    16,
+    23,
+    27,
+    31,
+    35,
+    39
+  ]
+}

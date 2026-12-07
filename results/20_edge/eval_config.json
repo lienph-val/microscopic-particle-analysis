@@ -11,6 +11,10 @@
   "min_area_px": 150,
   "px_per_um": 2.25,
   "exclude_border_in_size_stats": true,
+  "band_dice": {
+    "halfwidth_px": "max(1, round(mask.sum()/gt_1px.sum()/2))",
+    "footprint": "disk"
+  },
   "train_ids": [
     1,
     2,

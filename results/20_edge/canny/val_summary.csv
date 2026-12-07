@@ -14,6 +14,9 @@ edge_R@6,0.6142,0.0779
 edge_F1@6,0.4789,0.0904
 assd_um,4.1326,0.6241
 hd95_um,15.3079,1.6889
+edge_dice_band,0.3906,0.0625
+edge_iou_band,0.2443,0.05
+band_halfwidth_px,5.0,0.0
 px_accuracy,0.7727,0.0195
 px_precision,0.7832,0.0219
 px_recall,0.9797,0.0027
