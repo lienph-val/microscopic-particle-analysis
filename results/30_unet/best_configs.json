@@ -46,13 +46,17 @@
     40
   ],
   "best_configs": {
-    "UNet": {
-      "method": "UNet",
-      "variant": "rgb_flat_s150",
-      "in_ch": 3,
-      "checkpoint": "results/30_unet/checkpoints/unet_rgb_flat_s150.pt",
+    "UNet_final": {
+      "method": "UNet_final",
+      "variant": "ensemble",
+      "models": [
+        "rgb_flat_s150|grid|s42",
+        "rgb_flat_s150|rand|s42",
+        "flat_s150|rand|s43",
+        "rgb_clahe|rand|s44"
+      ],
       "params": {
-        "thresh": 0.8,
+        "thresh": 0.95,
         "low_ratio": 0.5,
         "min_obj": 30
       },
@@ -62,17 +66,26 @@
         "close_r": 2,
         "min_area_px": 150
       },
-      "train": {
-        "epochs": 30,
-        "batch_size": 8,
-        "lr": 0.001,
-        "base_ch": 32,
-        "seed": 42
+      "grain_pipeline": {
+        "name": "4. + \u0111i\u1ec1u ki\u1ec7n x\u00e1c su\u1ea5t bi\u00ean",
+        "baseline_carve": 0.6,
+        "dt_params": {
+          "t_in": 0.6,
+          "sigma": 2.0,
+          "h": 4.0,
+          "r_ratio": 0.7,
+          "tau_p": 0.3,
+          "grow": 0
+        }
       },
-      "val_edge_f1": 0.703158504608225,
-      "val_grain_f1": 0.735931487558667,
-      "tune_edge_f1": 0.703158504608225,
-      "tune_grain_f1": 0.735931487558667
+      "tta": "8 h\u01b0\u1edbng (4 g\u00f3c xoay x l\u1eadt ngang)",
+      "train": {
+        "epochs": 50,
+        "batch_size": 8,
+        "lr": 0.002,
+        "ema_decay": 0.99,
+        "base_ch": 32
+      }
     }
   }
 }

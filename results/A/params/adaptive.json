@@ -1,0 +1,17 @@
+{
+  "method": "adaptive",
+  "variant": "gray",
+  "params": {
+    "sigma": 2,
+    "block": 151,
+    "C": 40
+  },
+  "train_f1_at_tol": 0.5814,
+  "tolerance_px": 4,
+  "tuned_on_groups": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

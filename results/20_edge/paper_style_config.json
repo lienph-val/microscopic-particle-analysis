@@ -1,0 +1,18 @@
+{
+  "default_block": 221,
+  "default_C": 2,
+  "sweep_blocks": [
+    111,
+    221,
+    331
+  ],
+  "sweep_C": [
+    2,
+    5
+  ],
+  "methods": [
+    "GRAD_PRE",
+    "HED_PRE"
+  ],
+  "name": "Dice biên (quy trình tương tự paper)"
+}

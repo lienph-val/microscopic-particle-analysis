@@ -1,0 +1,3 @@
+Pipeline tách hạt cuối: 4. + điều kiện xác suất biên
+ngưỡng khoét (pipeline cũ): 0.6
+tham số DT: {'t_in': 0.6, 'sigma': 2.0, 'h': 4.0, 'r_ratio': 0.7, 'tau_p': 0.3, 'grow': 0}
